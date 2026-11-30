@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 75 352 365" width="352" height="365">
+  <defs>
+    <linearGradient id="airGradTrans" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#6ee77a" />
+      <stop offset="50%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="circuitGradTrans" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78cc6d" />
+      <stop offset="100%" stop-color="#00b4d8" />
+    </linearGradient>
+  </defs>
+
+  
+  <g stroke="url(#circuitGradTrans)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M168 172 L168 206 L142 232 A122 122 0 0 0 128 292" />
+    <circle cx="168" cy="162" r="9" fill="url(#circuitGradTrans)" />
+    <circle cx="114" cy="292" r="9" fill="url(#circuitGradTrans)" />
+    <line x1="123" y1="292" x2="132" y2="292" />
+
+    <path d="M135 322 A122 122 0 0 0 232 414" />
+    <circle cx="165" cy="382" r="9" fill="url(#circuitGradTrans)" />
+    <circle cx="256" cy="418" r="9" fill="url(#circuitGradTrans)" />
+
+    <path d="M280 414 A122 122 0 0 0 382 320" />
+    <circle cx="348" cy="382" r="9" fill="url(#circuitGradTrans)" />
+
+    <path d="M342 156 L342 204 L366 228 A122 122 0 0 1 384 288" />
+    <circle cx="342" cy="146" r="8" stroke-width="5" />
+    <circle cx="394" cy="288" r="9" fill="url(#circuitGradTrans)" />
+    <line x1="380" y1="288" x2="388" y2="288" />
+  </g>
+
+  
+  <g fill="url(#circuitGradTrans)">
+    <circle cx="204" cy="134" r="4" />
+    <circle cx="308" cy="134" r="5" />
+    <circle cx="136" cy="196" r="5" />
+    <circle cx="362" cy="182" r="3.5" />
+    <circle cx="128" cy="354" r="3.5" />
+    <circle cx="386" cy="354" r="4" />
+  </g>
+
+  
+  <path d="M256 96 C256 96 150 218 150 296 C150 356 197 400 256 400 C315 400 362 356 362 296 C362 218 256 96 256 96 Z" fill="none" stroke="url(#airGradTrans)" stroke-width="11" stroke-linejoin="round" />
+
+  
+  <path d="M256 112 C285 165 344 232 344 294 C344 344 306 382 256 384 C290 368 308 332 300 288 C292 242 266 196 256 112 Z" fill="url(#airGradTrans)" opacity="0.32" />
+
+  
+  <g stroke="url(#airGradTrans)" stroke-width="5.5" stroke-linecap="round" fill="none">
+    <path d="M224 188 L194 218 A78 78 0 0 0 172 268" />
+    <circle cx="229" cy="183" r="5" />
+    <path d="M228 214 L208 234" />
+    <circle cx="233" cy="209" r="5" />
+
+    <path d="M182 332 A86 86 0 0 0 226 356" />
+    <circle cx="233" cy="356" r="5.5" />
+
+    <path d="M244 352 C276 344 292 318 292 276" />
+    <path d="M276 376 C318 364 342 332 342 296" />
+    <circle cx="342" cy="288" r="5.5" />
+    <path d="M312 346 C322 336 326 324 326 310" />
+    <circle cx="326" cy="303" r="4.5" />
+  </g>
+
+  
+  <g fill="url(#airGradTrans)">
+    <path d="M222 262 C202 262 188 276 188 296 C188 316 202 330 220 330 C230 330 238 326 243 320 L243 328 L259 328 L259 264 L243 264 L243 272 C238 266 230 262 222 262 Z M224 277 C235 277 243 285 243 296 C243 307 235 315 224 315 C213 315 205 307 205 296 C205 285 213 277 224 277 Z" />
+    <circle cx="276" cy="242" r="10.5" />
+    <path d="M268 264 L284 264 L284 318 C284 342 272 356 248 362 L245 349 C261 344 268 334 268 318 Z" />
+    <path d="M296 264 L312 264 L312 275 C317 266 326 262 336 262 L336 279 C321 279 312 286 312 301 L312 328 L296 328 Z" />
+  </g>
+</svg>
